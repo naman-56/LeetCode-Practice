@@ -14,6 +14,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0125-valid-palindrome](https://github.com/naman-56/LeetCode-Practice/tree/main/0125-valid-palindrome/) | Easy |
 | [0412-fizz-buzz](https://github.com/naman-56/LeetCode-Practice/tree/main/0412-fizz-buzz/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
@@ -63,5 +64,6 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0125-valid-palindrome](https://github.com/naman-56/LeetCode-Practice/tree/main/0125-valid-palindrome/) | Easy |
 | [0283-move-zeroes](https://github.com/naman-56/LeetCode-Practice/tree/main/0283-move-zeroes/) | Easy |
 <!---LeetCode Topics End-->
